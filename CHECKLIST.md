@@ -8,6 +8,8 @@ Checklist remplie et rendue pendant l'évaluation, reprise ici en Markdown. Pour
 
 **Résultat : 19 points conformes sur 19.**
 
+📄 Version PDF rendue, avec les captures brutes : [LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf](docs/LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf)
+
 ## Virtualisation et système
 
 ### 1. VM nommée CTS-COM-03 : 2 vCPU, 4 Go de RAM, disque de 64 Go, TPM virtuel, carte réseau en NAT

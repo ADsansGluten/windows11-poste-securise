@@ -6,7 +6,7 @@ Projet d'évaluation finale du module **Virtualisation et Administration Poste C
 
 Scénario : en tant que technicien IT de l'entreprise fictive Contoso Technologies Services, je prépare de zéro le poste CTS-COM-03 de Malik Berrada, nouveau chargé d'affaires du service commercial. Le poste doit respecter la politique de sécurité de l'entreprise, puis être validé par une checklist de conformité de 19 points, chacun avec sa commande de vérification et sa preuve.
 
-**Résultat : 19 points sur 19 conformes, vérifiés après redémarrage complet.**
+**Résultat : 19 points sur 19 conformes, vérifiés après redémarrage complet.** 📄 [Checklist rendue (PDF)](docs/LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf)
 
 `VMware Workstation` `Windows 11` `PowerShell` `NTFS` `UAC` `Pare-feu Defender` `RDP / NLA` `IIS` `auditpol` `BitLocker`
 
@@ -213,7 +213,7 @@ Après un redémarrage complet, tout l'état est contrôlé en un seul bloc Powe
 
 ## 8. Checklist de conformité
 
-La checklist complète, avec la commande et la justification de chaque point, est dans [CHECKLIST.md](CHECKLIST.md).
+La checklist complète, avec la commande et la justification de chaque point, est dans [CHECKLIST.md](CHECKLIST.md). La version PDF rendue, avec toutes les captures brutes, est ici : [LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf](docs/LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf).
 
 | N° | Point de contrôle | État |
 |---|---|---|
@@ -247,7 +247,9 @@ La checklist complète, avec la commande et la justification de chaque point, es
 .
 ├── README.md
 ├── CHECKLIST.md          Checklist de conformité remplie (19 points)
-├── docs/captures/          Captures annotées des preuves
+├── docs/
+│   ├── LAVIGNE_Adrien_Checklist_CTS-COM-03.pdf   Checklist rendue (PDF)
+│   └── captures/           Captures annotées des preuves
 └── scripts/                Commandes PowerShell utilisées, regroupées par étape
     ├── 01-systeme.ps1
     ├── 02-comptes.ps1
